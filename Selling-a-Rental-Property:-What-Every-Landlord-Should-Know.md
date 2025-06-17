@@ -13,7 +13,7 @@ You may be subjected to:
 
 **Tip:** Should you wish to reinvest into another investment property, then consider a 1031 exchange to defer the taxes-if you adhere to the rules set forth by the IRS.
 
-## ** 3. Decide: Sell Vacant or With Tenants?**
+## 3. Decide: Sell Vacant or With Tenants?
 A tenant-occupied rental property for sale is, at times, a blessing and at others, a curse.
 With Tenants
 
@@ -29,7 +29,7 @@ With Tenants
 
 **Legal Note:** Consult local law prior to the termination of any lease or any request that tenants vacate. There are numerous strong tenant protection laws in many areas, and one improper step could lead you straight into legal difficulty.
 
-## ** 4. Check Lease Agreements and Local Laws**
+## 4. Check Lease Agreements and Local Laws
 Inspect your active leases before giving the "For Sale" sign to your vacant land listing. An active lease must be disclosed to buyers, and depending on the jurisdiction involved, it may actually pass with the land. 
 
 Consider, in particular, laws related to such as:
@@ -42,7 +42,7 @@ Consider, in particular, laws related to such as:
 
 In all cases, always consult your real estate attorney or a property management expert to make sure you're in legal compliance.
 
-## ** 5. Evaluate the Market**
+## 5. Evaluate the Market
 Market timing can greatly influence your final sale price. Consider the following:
 
 * Local home sales history 
@@ -53,7 +53,7 @@ Market timing can greatly influence your final sale price. Consider the followin
 
  If it is a favorable market, you could receive top dollar. If the market is cooling, it ultimately means that strong marketing will be necessary to compete.
 
-## ** 6. Price the Property Strategically**
+## 6. Price the Property Strategically
 Rental property pricing is different from pricing a primary residence. Investors care about cash flow, cap rate and potential appreciation, not just the appearance of your property.
 
 To price your rental competitively you should:
@@ -64,7 +64,7 @@ To price your rental competitively you should:
 
 * Look at investment properties that have sold within the past year in your area that are comparable.
 
-## ** 7. Make Smart Improvements**
+## 7. Make Smart Improvements
 Look at the property and see if updates are warranted before listing. You don't need to remodel the entire place, but you should:
 
 * Correct any safety or code issues.
@@ -75,7 +75,7 @@ Look at the property and see if updates are warranted before listing. You don't 
 
 If the property is tenant-occupied, plan any improvements appropriately and legally.
 
-## ** 8. Market to the Right Buyers**
+## 8. Market to the Right Buyers
 Target your marketing depending on who you are selling to:
 
 * **Owner-occupiers:** If the home will be vacant at sale.
@@ -86,7 +86,7 @@ Use listing language that speaks to their needs (for example, " tenant-occupied 
 
 It is usually good practice to be working with an agent who has experience selling investment properties.
 
-## ** 9. Prepare for Negotiations and Inspections**
+## 9. Prepare for Negotiations and Inspections
 Buyers (especially investors) are going to want to see the numbers. 
 Be sure to prepare:
 
@@ -100,7 +100,7 @@ Be sure to prepare:
 
 Also, expect a thorough inspection. Be diligent about maintenance and either fixing up any deferred maintenance before you list your property.
 
-## ** 10. Plan Ahead for the Proceeds**
+## 10. Plan Ahead for the Proceeds
 What are you going to do with the sale proceeds once your property sells? Some landlords will choose to:
 
 * Pay down debt.
